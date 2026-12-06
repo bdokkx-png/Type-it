@@ -1,1 +1,2 @@
-Print("passed etherealhub NIGHTLINE DEFENCE")
+warn("etherealhub NIGHTLINE DEFENCE: ethereal.cc is disabled right now. Check back later.")
+return false
